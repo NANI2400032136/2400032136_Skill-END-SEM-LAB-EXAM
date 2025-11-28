@@ -1,0 +1,58 @@
+.course-list-app {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.course-list {
+  list-style: none;
+  padding: 0;
+}
+
+.course-list li {
+  background-color: #f4f4f4;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: grab; /* Indicates the item can be picked up */
+  border: 1px solid #eee;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+/* Style for the item currently being dragged */
+.course-list li.dragging {
+  opacity: 0.5;
+  border: 2px dashed #007bff;
+  background-color: #e0f0ff;
+}
+
+.course-number {
+    font-weight: bold;
+    margin-right: 10px;
+    color: #007bff;
+}
+
+.course-name {
+    flex-grow: 1;
+}
+
+/* Style for the displayed updated order */
+.updated-order {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px dashed #ccc;
+}
+
+.updated-order h3 {
+    font-size: 1.1em;
+    color: #333;
+}
+
+.updated-order ol {
+    padding-left: 20px;
+}
